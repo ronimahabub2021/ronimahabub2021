@@ -22,7 +22,7 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 | ML models served as clean FastAPI services | Order, lead and customer-support automation flows |
 | NLP and classical ML, end to end | Self-hosted automation with Docker |
 
-> My automation work so far lives in teaching and client-style demo workflows; public n8n workflow repositories are in progress. Happy to walk through live workflows on a call.
+> Public automation workflows: [n8n-ai-automation-workflows](https://github.com/ronimahabub2021/n8n-ai-automation-workflows) — importable order-intake, lead-capture and reminder workflows (demo/sample data, credential-free core). Happy to walk through live workflows on a call.
 
 ## Featured projects
 
@@ -30,6 +30,7 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 |---|---|---|
 | [Deep-Research-AI](https://github.com/ronimahabub2021/Deep-Research-AI) | Research agent that plans a topic, searches web + academic sources (arXiv, OpenAlex, Crossref) and writes a cited report, exportable to PDF/DOCX/Markdown | LangGraph · FastAPI · Next.js · TypeScript |
 | [customer-support-agent](https://github.com/ronimahabub2021/customer-support-agent) | ShopBD AI Support — full-stack e-commerce support: Gemini chat grounded in a business knowledge base, human handoff, orders and an admin dashboard (demo project, sample data) | Gemini API · FastAPI · React · SQLite · Docker |
+| [n8n AI Automation Workflows](https://github.com/ronimahabub2021/n8n-ai-automation-workflows) | Importable n8n workflows: AI order intake with validation, lead scoring + reply drafts, daily Telegram reminder (demo/sample data) | n8n · Webhooks · Telegram · JavaScript |
 | [perms-exam-result-system](https://github.com/ronimahabub2021/perms-exam-result-system) | Secure exam-result portal — Excel import, validation and publishing for admins; Roll + Phone lookup for candidates; Bangla/English | Next.js · FastAPI · PostgreSQL/SQLite |
 | [Sentiment Analysis API](https://github.com/ronimahabub2021/-fastapi-sentiment-analysis-lstm) | 4-class sentiment classification (BiLSTM) served behind a FastAPI endpoint | TensorFlow/Keras · FastAPI · NLP |
 | [Weather Prediction API](https://github.com/ronimahabub2021/Weather-Prediction-System-using-Machine-Learning-FastAPI-NSDA-Level-6-) | NSDA Level 6 project: scikit-learn model comparison served via a `/predict` API | scikit-learn · FastAPI · Pandas |
