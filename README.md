@@ -1,3 +1,15 @@
+## Md. Roni Mahabub — AI Engineer | AI Automation Engineer
+
+AI Trainer with 3–4 years of training and mentoring experience in AI, Machine Learning, Generative AI and Python. I build LLM agents, RAG applications and n8n workflow automations, and teach AI automation hands-on.
+
+- B.Sc. in Computer Science and Engineering · NSDA Level 6 (AI/ML)
+- AI Trainer, e-Learning & Earning Ltd.
+- Portfolio: https://ronimahabub2021.github.io/Roni-Mahabub/
+- LinkedIn: https://www.linkedin.com/in/ronimahabub
+- Email: ronimahabub2021@gmail.com
+
+---
+
 <!-- ═══════════════════════════════════════════════════════════════════ -->
 <!--                    MD. RONI MAHABUB — AI ENGINEER                      -->
 <!--               GitHub Profile README  ·  Advanced Edition           -->
@@ -62,7 +74,7 @@ class AIEngineer:
     name:       str = "Md. Roni Mahabub"
     title:      str = "AI Engineer & Machine Learning Researcher"
     education:  str = "BSc · Computer Science & Engineering"
-    location:   str = "Rajshahi, Bangladesh 🇧🇩"
+    location:   str = "Dhaka, Bangladesh 🇧🇩"
     teaching:   str = "Data Science & AI  @  Core Campus (YouTube)"
     contact:    str = "ronimahabub2021@gmail.com"
 
