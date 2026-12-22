@@ -12,7 +12,7 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronimahabub)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=googlechrome&logoColor=white)](https://ronimahabub2021.github.io/Roni-Mahabub/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/ronimahabub2021)
+[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/ronimahabub21)
 [![Email](https://img.shields.io/badge/Email-ronimahabub2021%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ronimahabub2021@gmail.com)
 
 ---
@@ -24,7 +24,7 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 | [Deep-Research-AI](https://github.com/ronimahabub2021/Deep-Research-AI) | Research agent that plans a topic, searches the web, and writes a cited report | Python · LangGraph · FastAPI |
 | [customer-support-agent](https://github.com/ronimahabub2021/customer-support-agent) · [Live demo](https://customer-support-agent-5nvw.onrender.com) | AI support agent that answers from a knowledge base and escalates to a human | Python · LLM · RAG |
 | [ai-business-automation-platform](https://github.com/ronimahabub2021/ai-business-automation-platform) | WhatsApp commerce automation for small businesses: orders, leads and reminders | n8n · AI Agents · Webhooks |
-| [enterprise-rag-document-intelligence](https://github.com/ronimahabub2021/enterprise-rag-document-intelligence) | Document Q&A with citations, evaluation and observability | RAG · Vector DB · FastAPI |
+| [enterprise-rag-knowledge-assistant](https://github.com/ronimahabub2021/enterprise-rag-knowledge-assistant) | Document Q&A with citations, evaluation and observability | RAG · Vector DB · FastAPI |
 | [bangla-ai-voice-agent](https://github.com/ronimahabub2021/bangla-ai-voice-agent) | Bangla voice agent for businesses — speak in Bangla, get answered in Bangla | Speech · LLM · TTS |
 | [n8n-ai-automation-workflows](https://github.com/ronimahabub2021/n8n-ai-automation-workflows) | Import-ready n8n workflows for leads, support, content and reporting | n8n · APIs · AI |
 
@@ -54,4 +54,4 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 
 ## Connect
 
-[LinkedIn](https://www.linkedin.com/in/ronimahabub) · [Portfolio](https://ronimahabub2021.github.io/Roni-Mahabub/) · [Kaggle](https://www.kaggle.com/ronimahabub2021) · [YouTube](https://www.youtube.com/@CoreCampus) · [Email](mailto:ronimahabub2021@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/ronimahabub) · [Portfolio](https://ronimahabub2021.github.io/Roni-Mahabub/) · [Kaggle](https://www.kaggle.com/ronimahabub21) · [YouTube](https://www.youtube.com/@CoreCampus) · [Email](mailto:ronimahabub2021@gmail.com)
