@@ -10,48 +10,44 @@ I build LLM agents, RAG applications and AI workflow automations — and I teach
 
 🟢 **Open to:** AI Engineer · AI Automation Engineer · AI Agent Developer roles — Dhaka & remote
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ronimahabub)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=googlechrome&logoColor=white)](https://ronimahabub2021.github.io/Roni-Mahabub/)
-[![Kaggle](https://img.shields.io/badge/Kaggle-Profile-20BEFF?style=flat&logo=kaggle&logoColor=white)](https://www.kaggle.com/ronimahabub21)
-[![Email](https://img.shields.io/badge/Email-ronimahabub2021%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white)](mailto:ronimahabub2021@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/roni-mahabub-3a4b6b202/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Visit-111827?style=flat&logo=googlechrome&logoColor=white)](https://roni-mahabub-portfolio.vercel.app/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:ronimahabub2021@gmail.com)
 
 ---
 
-## Featured projects
+## 🚀 Featured Projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [Deep-Research-AI](https://github.com/ronimahabub2021/Deep-Research-AI) | Research agent that plans a topic, searches the web, and writes a cited report | Python · LangGraph · FastAPI |
-| [customer-support-agent](https://github.com/ronimahabub2021/customer-support-agent) · [Live demo](https://customer-support-agent-5nvw.onrender.com) | AI support agent that answers from a knowledge base and escalates to a human | Python · LLM · RAG |
-| [ai-business-automation-platform](https://github.com/ronimahabub2021/ai-business-automation-platform) | WhatsApp commerce automation for small businesses: orders, leads and reminders | n8n · AI Agents · Webhooks |
-| [enterprise-rag-knowledge-assistant](https://github.com/ronimahabub2021/enterprise-rag-knowledge-assistant) | Document Q&A with citations, evaluation and observability | RAG · Vector DB · FastAPI |
-| [bangla-ai-voice-agent](https://github.com/ronimahabub2021/bangla-ai-voice-agent) | Bangla voice agent for businesses — speak in Bangla, get answered in Bangla | Speech · LLM · TTS |
-| [n8n-ai-automation-workflows](https://github.com/ronimahabub2021/n8n-ai-automation-workflows) | Import-ready n8n workflows for leads, support, content and reporting | n8n · APIs · AI |
+Strongest first. Stacks below match what each repository actually uses.
 
-**More projects:** [AI Business Data Analyst](https://github.com/ronimahabub2021/ai-business-data-analyst) · [PERMS — School Portal](https://github.com/ronimahabub2021/perms-school-portal-system) · [Sentiment Analysis](https://github.com/ronimahabub2021/sentiment-analysis-app) · [Weather Forecast App](https://github.com/ronimahabub2021/weather-forecast-app) · [Portfolio](https://github.com/ronimahabub2021/Roni-Mahabub)
+| Project | What it does | Stack (as built) | Live demo |
+|---|---|---|---|
+| [Deep-Research-AI](https://github.com/ronimahabub2021/Deep-Research-AI) | LangGraph research agent that plans a topic, searches web + academic sources, and writes a cited report with PDF / DOCX / Markdown export | LangGraph · FastAPI · Next.js + TypeScript · Gemini / OpenRouter · Tavily / DuckDuckGo · arXiv / Semantic Scholar · SQLite | — (run locally) |
+| [ShopBD AI Support — customer-support-agent](https://github.com/ronimahabub2021/customer-support-agent) | Full-stack e-commerce support: Gemini chat grounded in a business knowledge base, human handoff, orders and an admin dashboard | FastAPI · React · Gemini · SQLite | [Live demo](https://shopbd-frontend.onrender.com) |
+| [Enterprise RAG Knowledge Assistant](https://github.com/ronimahabub2021/enterprise-rag-knowledge-assistant) | Answers only from retrieved document evidence, with citations and an honest refusal when the answer is not in the documents | FastAPI · TF-IDF retrieval (scikit-learn) · extractive cited answers · no API key required | [Live demo](https://enterprise-rag-knowledge-assistant-qxzh.onrender.com) |
+| [AI Business Automation Platform](https://github.com/ronimahabub2021/ai-business-automation-platform) | n8n lead/order workflows plus a FastAPI backend with a human-approval queue, follow-ups, logs and an admin dashboard (demo/sample data) | n8n · FastAPI · SQLAlchemy · Telegram alerts | [Live demo](https://ai-business-automation-platform-rmqc.onrender.com) |
+| [Bangla AI Voice Agent](https://github.com/ronimahabub2021/bangla-ai-voice-agent) | Bangla + English voice support agent with human handoff and conversation history (demo/sample data) | Browser Web Speech API (speech-to-text + text-to-speech) · FastAPI · rule-based Bangla / Banglish / English intents | [Live demo](https://bangla-ai-voice-agent.onrender.com) |
+| [n8n AI Automation Workflows](https://github.com/ronimahabub2021/n8n-ai-automation-workflows) | Importable workflows: order-intake validation, lead scoring + reply drafts, and a daily Telegram reminder (demo/sample data, credential-free core) | n8n · JSON workflow exports | — (import into n8n) |
 
----
+> Note on retrieval and voice, to keep claims exact: the Enterprise RAG assistant uses **TF-IDF retrieval** (not a vector database), and the Bangla voice agent uses the **browser Web Speech API** (not Whisper). Free-tier demos may take a moment to wake up.
 
-## Core skills
+## 🧠 Core Skills
 
-| Area | Tools |
-|---|---|
-| AI Engineering | LLM Agents · LangGraph · RAG · Prompt Engineering · Hugging Face |
-| ML / Data | Python · scikit-learn · Pandas · NumPy · TensorFlow · PyTorch |
-| Automation | n8n · Webhooks · REST APIs · WhatsApp / Messenger automation |
-| Backend & Web | FastAPI · Flask · Django · JavaScript · HTML/CSS |
-| Databases & DevOps | PostgreSQL · MySQL · SQLite · Vector DBs · Git · Docker |
+- **AI Engineering:** LLM agents, LangGraph, RAG, TF-IDF retrieval, prompt engineering, browser Web Speech API
+- **Automation:** n8n, webhooks, REST APIs, Telegram alerts, human-in-the-loop approval flows
+- **Backend:** Python, FastAPI, SQLAlchemy, Node.js
+- **Frontend:** React, Next.js, TypeScript, Tailwind CSS
+- **Data & Tools:** PostgreSQL, MySQL, SQLite, Git, Docker
 
----
+## 💼 Services
 
-## Experience
+- AI chatbots & customer-support agents for websites and messaging channels
+- RAG knowledge assistants over company documents
+- AI workflow automation (leads, orders, reporting, follow-ups)
+- AI / ML / Python training and mentoring
 
-- **AI & Automation Engineer** — building LLM agents, RAG systems and n8n automations for real business workflows
-- **AI Trainer / Instructor** — Bhuban IT Institute · Prime Tech Solutions Ltd. · Shanto-Mariam University of Creative Technology · Freelancer.com
-- **Content Creator** — [Core Campus](https://www.youtube.com/@CoreCampus) on YouTube: practical AI, ML and automation tutorials
+## 📫 Contact
 
----
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/ronimahabub) · [Portfolio](https://ronimahabub2021.github.io/Roni-Mahabub/) · [Kaggle](https://www.kaggle.com/ronimahabub21) · [YouTube](https://www.youtube.com/@CoreCampus) · [Email](mailto:ronimahabub2021@gmail.com)
+- LinkedIn: https://www.linkedin.com/in/roni-mahabub-3a4b6b202/
+- Portfolio: https://roni-mahabub-portfolio.vercel.app/
+- Email: ronimahabub2021@gmail.com
