@@ -1,3 +1,11 @@
+## RonixBD - AI Automation for Businesses
+
+Founder of RonixBD: AI chatbots, n8n workflow automation and voice agents for businesses.
+
+Start a project: https://ronixbd.vercel.app/
+
+---
+
 # Md. Roni Mahabub
 
 ### AI Engineer · AI Automation Engineer · AI Trainer
